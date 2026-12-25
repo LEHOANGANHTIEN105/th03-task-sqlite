@@ -65,8 +65,8 @@ Các ảnh chụp màn hình ứng dụng được lưu trong thư mục `screen
 
 | Hình ảnh | Nội dung |
 |---|---|
-| `01-home.png` | Màn hình danh sách công việc |
-| `02-add-task.png` | Màn hình thêm công việc |
-| `03-edit-task.png` | Màn hình chỉnh sửa công việc |
-| `04-completed-task.png` | Màn hình công việc đã hoàn thành |
-| `05-delete-confirm.png` | Hộp thoại xác nhận xóa |
+| `01-home.jpg` | Màn hình danh sách công việc |
+| `02-add-task.jpg` | Màn hình thêm công việc |
+| `03-edit-task.jpg` | Màn hình chỉnh sửa công việc |
+| `04-completed-task.jpg` | Màn hình công việc đã hoàn thành |
+| `05-delete-confirm.jpg` | Hộp thoại xác nhận xóa |
