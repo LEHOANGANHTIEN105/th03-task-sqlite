@@ -2,7 +2,7 @@
 
 ## 1. Giới thiệu
 
-Tên bài thực hành: TH03 – Ứng dụng Quản lý Công việc (Task Manager).
+Tên bài thực hành: TH03 – Ứng dụng quản lý công việc lưu SQLite cục bộ
 
 Ứng dụng được xây dựng bằng React Native và Expo, sử dụng SQLite để lưu trữ công việc trực tiếp trên thiết bị, cho phép người dùng quản lý danh sách công việc một cách đơn giản và thuận tiện.
 
