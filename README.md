@@ -51,7 +51,7 @@ Mở Expo Go trên điện thoại và quét mã QR để chạy ứng dụng.
 | 7 | Lọc theo trạng thái | Thành công |
 | 8 | Đóng và mở lại ứng dụng để kiểm tra dữ liệu SQLite | Thành công |
 
-## 6. Ghi chú quá trình học
+## 6. Ghi chú thực hành với PLAI
 
 Trong quá trình thực hiện bài thực hành, em gặp vấn đề về giao diện bị dịch chuyển khi bàn phím xuất hiện trong lúc nhập nội dung công việc.
 
